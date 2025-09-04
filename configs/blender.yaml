@@ -1,0 +1,4 @@
+weight_cf: 0.7
+weight_content: 0.3
+mmr_lambda: 0.4
+k: 10
